@@ -6,7 +6,7 @@ This page will serve as the launching off point for initiatives run **with ICONi
 $~$
 
 ### Core Initiatives
-These are legacy initiatives (primarily of the Community Managers), in which community input and grounds for improvement is welcome in line with the valued of with ICONists.
+These are legacy initiatives (primarily of the Community Managers), in which community input and grounds for improvement is welcome in line with the values of with ICONists.
 
 > 🔵 ICON Discord Design and Maintenance (content to be added)
 > 
