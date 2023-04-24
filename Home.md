@@ -5,7 +5,22 @@ This page will serve as the launching off point for initiatives run **with ICONi
 
 $~$
 
-### Promotions
+### Core Initiatives
+These are legacy initiatives (primarily of the Community Managers), in which community input and grounds for improvement is welcome in line with the valued of with ICONists.
+
+> 🔵 ICON Discord Design and Maintenance (content to be added)
+> 
+> 🔵 ICON Discord Daily Quiz (content to be added)
+> 
+> 🔵 ICON Zealy Implementation (content to be added)
+> 
+> 🔵 Community content for the @helloiconworld twitter handle (content to be added)
+> 
+> 🔵 with ICONists DAO design and implementation (content to be added)
+
+$~$
+
+### Collaborations
 These activities are currently being promoted and/or managed by members of with ICONists.
 
 
