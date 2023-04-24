@@ -16,6 +16,8 @@ These are legacy initiatives (primarily of the Community Managers), in which com
 > 
 > 🔵 Community content for the @helloiconworld twitter handle (content to be added)
 > 
+> 🔵 Maintenance of the Official ICON Telegram as a read-only news feed (content to be added)
+> 
 > 🔵 with ICONists DAO design and implementation (content to be added)
 
 $~$
