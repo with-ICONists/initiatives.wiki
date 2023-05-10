@@ -19,6 +19,8 @@ These are legacy initiatives (primarily of the Community Managers), in which com
 > 🔵 Maintenance of the Official ICON Telegram as a read-only news feed (content to be added)
 > 
 > 🔵 with ICONists DAO design and implementation (content to be added)
+> 
+> 🔵 Community Contribution Tracking (content to be added)
 
 $~$
 
