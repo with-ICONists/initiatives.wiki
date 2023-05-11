@@ -10,7 +10,7 @@ These are legacy initiatives (primarily of the Community Managers), in which com
 
 > 🔵 ICON Discord Design and Maintenance (content to be added)
 > 
-> 🔵 ICON Discord Daily Quiz (content to be added)
+> 🔵 [ICON Discord Daily Quiz](https://github.com/with-ICONists/initiatives/blob/main/initiatives/icon-discord-daily-quiz.md)
 > 
 > 🔵 ICON Zealy Implementation (content to be added)
 > 
