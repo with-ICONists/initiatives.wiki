@@ -44,6 +44,6 @@ $~$
 ### Resources
 The following are resources to help community members with accessing the initiatives above.
 
-> 🔵
+> 🔵 WIP (With ICONist Proposal) Pro-Forma (content to be added)
 
 $~$
