@@ -51,6 +51,6 @@ $~$
 ### Resources
 The following are resources to help community members with accessing the initiatives above.
 
-> 🔵 [WIP (With ICONist Proposal) Pro-Forma](https://github.com/with-ICONists/initiatives/files/11497075/PROPOSAL_FORM_with_ICONISTS-final_1.pdf)
+> 🔵 [WIP (With ICONist Proposal) Pro-Forma.pdf](https://github.com/with-ICONists/initiatives/files/11497075/PROPOSAL_FORM_with_ICONISTS-final_1.pdf)
 
 $~$
