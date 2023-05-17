@@ -41,6 +41,13 @@ These are community bounties, available for community members to complete for th
 
 $~$
 
+### Proposals
+The following are proposals raised for a DAO vote
+
+> 🔵 [WIP1 - Changes to ICON Discord Daily Quiz.pdf](https://github.com/with-ICONists/initiatives/files/11501433/WIP1.-.Changes.to.ICON.Discord.Daily.Quiz.pdf)
+
+$~$
+
 ### Resources
 The following are resources to help community members with accessing the initiatives above.
 
