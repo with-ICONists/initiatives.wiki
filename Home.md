@@ -53,4 +53,6 @@ The following are resources to help community members with accessing the initiat
 
 > 🔵 [WIP (With ICONist Proposal) Pro-Forma.pdf](https://github.com/with-ICONists/initiatives/files/11497075/PROPOSAL_FORM_with_ICONISTS-final_1.pdf)
 
+> 🔵 [WIP (With ICONist Proposal) Submission Form.pdf](https://forms.gle/1rqzjrAaJpY86Ymz7)
+
 $~$
